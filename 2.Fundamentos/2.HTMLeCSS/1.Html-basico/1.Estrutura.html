@@ -1,0 +1,73 @@
+<!DOCTYPE html> <!--Especifica para o navegador que é um documento html5-->
+<html lang="pt-br"> <!--A tag html root da sua página e o atributo lang define idioma padrão da página-->
+
+<head> <!--Trata de metadados do html-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O básico</title>
+
+    <style> /*Não é o melhor jeito de estilizar uma página*/
+    /*li {background-color: red} Para estilizar os elementos*/
+    
+    #cabecalho-um {font-weight: bold;} /*Para ids*/
+        
+    .italico{font-style: italic;}/*Para classes*/
+    </style>
+
+</head>
+
+<body> <!--O corpo da sua página-->
+
+    <h1>Tudo no html são tags</h1>
+
+    <tag>
+        <corpodatag>
+            <tagsemfechamento atributo="valor1 valor2" atributo2>
+        </corpodatag>
+    </tag>
+
+    &lt;tag&gt;
+    &lt;corpodatag&gt;
+    &lt;tagsemfechamento atributo=&quot;valor1 valor2&quot; atributo2&gt;
+    &lt;/corpodatag&gt;
+    &lt;/tag&gt;
+
+    <h2 id="cabecalho-um">Id e classes</h2>
+
+    <ul>
+    <li>Id: São únicos no documento</li>
+    <li>Class: Podem se repetir</li>
+    </ul>
+
+    <h3 id="cabecalho-dois" class="italico">Tetse</h3>
+
+    <h2>h1 até h6</h2>
+
+    <p>A semântica no html é importante para deixar bem estruturado o seu documento.</p>
+
+    <h2>Tags para texto (inline)</h2>
+
+    <ul>
+        <li>p e strong: para texto em negrito;</li>
+        <li>i e em: para texto em itálico;</li>
+        <li>a: para criar links;</li>
+        <li>img: para carregar imagens;</li>
+        <li>s e del: riscar texto;</li>
+        <li>u e ins: sublinhar o texto;</li>
+        <li>sup e sub: texto elevado e rebaixado;</li>
+        <li>q: citação inline;</li>
+        <li>span: container generico inline.</li>
+    </ul>    
+
+    <h2>Tags em bloco</h2>
+
+    <ul>
+        <li>blockquote: bloco de citação;</li>
+        <li>hr: linha horizontal;</li>
+        <li>code: indicar código</li>
+        <li>pre: respeita os espaços em branco, quebras de linha e etc;</li>
+        <li>div: container generico em bloco.</li>
+    </ul>
+</body>
+
+</html>

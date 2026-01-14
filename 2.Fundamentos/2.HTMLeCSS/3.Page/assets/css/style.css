@@ -3,15 +3,122 @@
     padding: 0;
 }
 
-/*
-font-family: "Montserrat", sans-serif;
-font-family: "Open Sans", sans-serif;
-*/
-
-body{
-   font-family: "Open Sans", sans-serif; 
+html {
+    font-size: 62.5%;
+    height: 100vh;
+    background-image: linear-gradient(to right,#850BEA, #6C3996, #553B6B);
 }
 
-h1, h2, h3, h4, h5, h6{
+/*
+font-family: "Montserrat", sans-serif;
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 100vh;
+}
+
+.name{
+    color: white;
+    padding: 5px;
+}
+
+h1{
     font-family: "Montserrat", sans-serif;
+    font-size: 10rem;
+}
+
+.skills{
+    font-size: 1.3rem;
+    color: white;
+    padding: 5px;
+    font-family: sans-serif;
+}
+
+.social-media img{
+    height: 70px;
+    width: 70px;    
+}
+
+.more{
+    margin-top: 60px;
+}
+
+.more a{
+    color: white;
+    text-decoration: none;
+    font-size: 4rem;
+    border: 2px solid white;
+    padding: 7px;
+    border-radius: 8px;
+}
+
+
+@media(max-width: 900px){
+    h1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 9rem;
+    }
+    .skills{
+    font-size: 1rem;
+    }
+    .social-media img{
+    height: 50px;
+    width: 50px;
+    }
+    .more{
+    margin-top: 40px;
+    }
+    .more a{
+        font-size: 2rem;
+    }
+
+}
+
+@media(max-width: 700px){
+    h1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 7rem;
+    }
+    .skills{
+    font-size: 0.8rem;
+    }
+    .social-media img{
+    height: 30px;
+    width: 30px;
+    }
+    .more{
+    margin-top: 30px;
+    }
+    .more a{
+        font-size: 1rem;
+    }
+
+}
+
+@media(max-width: 600px){
+    h1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 5rem;
+    }
+    .skills{
+    font-size: 0.5rem;
+    }
+    .social-media img{
+    height: 20px;
+    width: 20px;
+    }
+    .more{
+    margin-top: 20px;
+    }
+    .more a{
+        font-size: 0.8rem;
+    }
+
 }

@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*Par anão quebrar o layout*/
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: hsl(212, 45%, 89%);
+    min-height: 100vh; /*Tenha pelo menos o tamanho da tela cheia, mas se o conteúdo crescer e precisar de mais espaço, pode esticar à vontade*/
+    display: flex;
+    flex-direction: column; /*serve para organizar os grandes blocos da sua página um embaixo do outro*/
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    background-color: white;
+    width: 320px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /*box-shadow: [deslocamento-x (horizontal)] [deslocamento-y (vertical)] [desfoque] [espalhamento] [cor];*/
+}
+
+.card img{
+    width: 100%; /*vai forçar a imagem a ajustar ao tamanho do "pai" o .card que é 320px*/
+    border-radius: 10px;
+    display: block; /*se não usasse o display: block, o texto tentaria "subir" e ficar ao lado da imagem se houvesse espaço.*/
+}
+
+.texto{
+    padding: 20px 10px; /*padding: top right bottom left*/
+}
+
+.texto h1{
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: hsl(218, 44%, 22%);
+}
+
+.texto p{
+    font-size: 15px;
+    line-height: 1.5; /*controla o espaçamento entre as linhas de um texto.*/
+    color: hsl(220, 15%, 55%);
+}
+
+.attribution{
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.attribution a{
+    text-decoration: none;
+}

@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital@0;1&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    background-color: hsl(0, 0%, 8%);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 15px;
+    width: 90%; /*Em telas pequenas ele deve ocupar 90% da tela*/
+    max-width: 375px; /*Isso garante que em telas grandes não vai distorcer os itens*/
+    padding: 40px;
+    gap: 40px; /*Cria espaço automático entre os itens*/
+}
+
+.persona{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.persona img{
+    border-radius: 50%; /* Isso cria o círculo */
+    object-fit: cover; /* Importante para não amassar a imagem */
+    height: 90px;
+    width: 90px;
+    margin-bottom: 25px;
+}
+
+.persona h1{
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+    margin-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+.persona h3{
+    font-weight: 600;
+    color: hsl(75, 94%, 57%);
+    margin-bottom: 25px;
+}
+
+.persona p{
+    font-weight: 400;
+    color: hsl(0, 0%, 100%);
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%; /*Para que os botões ocupem o espaço do width corretamente PORAAAAA*/
+}
+
+.cards a{
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.cards a:hover{
+    color: hsl(0, 0%, 12%);
+    background-color: hsl(75, 94%, 57%);
+}

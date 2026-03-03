@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /*Par anão quebrar o layout*/
+    box-sizing: border-box; /*Para não quebrar o layout*/
     font-family: 'Outfit', sans-serif;
 }
 

@@ -1,3 +1,5 @@
-# Aprendendo javascript para deixar de ser burra
+# Desenvolvimento web básico
 
-Repositório destinado aos meus estudos de javascript com vários materiais que tenho disponível, desde: curso web moderna, livros e muitos exercícios na neps academy e codewars. 
+Repositório destinado aos meus estudos sobre desenvolvimento web (HTML, CSS e JS).
+
+DISCLAIMER: JS eu vou aprende mais para frente, html e css já estão me servindo bem para os projetos simples que estou fazendo.
